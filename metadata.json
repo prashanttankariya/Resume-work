@@ -1,0 +1,7 @@
+{
+  "name": "Prashant Tankariya - 2026 AI Portfolio",
+  "description": "A hyper-modern, AI-augmented developer portfolio for Prashant Tankariya featuring an intelligent concierge, glassmorphic bento layouts, and futuristic aesthetics.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
